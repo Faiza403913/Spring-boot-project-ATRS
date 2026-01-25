@@ -1,0 +1,12 @@
+com\bank\atrs\service\service\UserService.class
+com\bank\atrs\service\service\impl\RiskScoringServiceImpl.class
+com\bank\atrs\service\service\impl\UserServiceImpl.class
+com\bank\atrs\service\service\RiskScoringService.class
+com\bank\atrs\service\config\RestTemplateConfig.class
+com\bank\atrs\service\exception\BusinessException.class
+com\bank\atrs\service\exception\ValidationException.class
+com\bank\atrs\service\service\TransactionService.class
+com\bank\atrs\service\service\impl\TransactionServiceImpl.class
+com\bank\atrs\service\mapper\TransactionMapper.class
+com\bank\atrs\service\service\AuditService.class
+com\bank\atrs\service\service\impl\AuditServiceImpl.class
