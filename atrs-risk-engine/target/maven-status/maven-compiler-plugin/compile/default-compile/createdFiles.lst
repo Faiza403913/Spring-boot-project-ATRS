@@ -1,0 +1,8 @@
+com\bank\atrs\riskengine\service\RiskCalculationService.class
+com\bank\atrs\riskengine\service\impl\RiskCalculationServiceImpl.class
+com\bank\atrs\riskengine\service\impl\MediumAmountRuleEvaluator.class
+com\bank\atrs\riskengine\service\RiskEngineService.class
+com\bank\atrs\riskengine\service\impl\HighAmountRuleEvaluator.class
+com\bank\atrs\riskengine\AtrsRiskEngineApplication.class
+com\bank\atrs\riskengine\rules\RiskRuleEvaluator.class
+com\bank\atrs\riskengine\controller\RiskCalculationController.class
