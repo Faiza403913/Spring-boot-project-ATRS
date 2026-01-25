@@ -1,0 +1,11 @@
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\config\JpaConfig.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\entity\RiskScoreEntity.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\entity\AuditLogEntity.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\entity\TransactionEntity.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\repository\AuditLogRepository.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\entity\RiskRuleEntity.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\entity\UserEntity.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\repository\UserRepository.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\repository\RiskScoreRepository.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\repository\TransactionRepository.java
+C:\Users\zaifa\Documents\workspace-spring-tools-for-eclipse-5.0.1.RELEASE\atrs-persistence\src\main\java\com\bank\atrs\persistence\repository\RiskRuleRepository.java

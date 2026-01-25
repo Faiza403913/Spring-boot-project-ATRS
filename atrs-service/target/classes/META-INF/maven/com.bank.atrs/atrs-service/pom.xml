@@ -1,0 +1,81 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.bank.atrs</groupId>
+        <artifactId>atrs-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../atrs-parent/pom.xml</relativePath>
+    </parent>
+
+    <artifactId>atrs-service</artifactId>
+    
+    <dependencies>
+
+        <!-- ===== INTERNAL MODULES ===== -->
+
+        <!-- Common DTOs & Enums -->
+        <dependency>
+            <groupId>com.bank.atrs</groupId>
+            <artifactId>atrs-common</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+        </dependency>
+
+        <!-- Persistence Layer -->
+        <dependency>
+            <groupId>com.bank.atrs</groupId>
+            <artifactId>atrs-persistence</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+        </dependency>
+
+        <!-- ===== SPRING CORE ===== -->
+
+        <!-- Core Spring Context -->
+        
+
+        <!-- REST client (for calling atrs-risk-engine) -->
+        <dependency>
+        <groupId>org.springframework</groupId>
+        <artifactId>spring-web</artifactId>
+        </dependency>
+
+        <!-- Transaction management -->
+        
+
+        <!-- ===== LOGGING ===== -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+        </dependency>
+
+        <!-- ===== OPTIONAL ===== -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- ===== TESTING ===== -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+<dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
+            <scope>test</scope>
+        </dependency>
+ <dependency>
+ <groupId>org.springframework.security</groupId>
+ <artifactId>spring-security-core</artifactId>
+ </dependency>
+
+        
+    </dependencies>
+
+</project>

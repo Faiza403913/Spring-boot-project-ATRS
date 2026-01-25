@@ -1,0 +1,11 @@
+com\bank\atrs\persistence\repository\TransactionRepository.class
+com\bank\atrs\persistence\entity\UserEntity.class
+com\bank\atrs\persistence\repository\AuditLogRepository.class
+com\bank\atrs\persistence\repository\UserRepository.class
+com\bank\atrs\persistence\entity\RiskRuleEntity.class
+com\bank\atrs\persistence\entity\TransactionEntity.class
+com\bank\atrs\persistence\entity\AuditLogEntity.class
+com\bank\atrs\persistence\entity\RiskScoreEntity.class
+com\bank\atrs\persistence\repository\RiskRuleRepository.class
+com\bank\atrs\persistence\repository\RiskScoreRepository.class
+com\bank\atrs\persistence\config\JpaConfig.class
